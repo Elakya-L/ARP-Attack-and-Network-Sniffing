@@ -27,10 +27,12 @@ In windows 7 give the command arp -a
 
 
 From kali linux issue the command :
+```
 sudo arpspoof -i eth0 -t <target system> <gateway>
+```
 ## OUTPUT:
 
-
+![spoof](/ARP-Attack-and-Network-Sniffing/images4/arpspoof.png)
  dsniff:
 
 
@@ -45,13 +47,16 @@ In Metasploit open the ftp console as below. Also you can try other ftp websites
 
 
 In Kali issue the following commands:
+```
 sudo dsnifff
+```
 ## OUTPUT:
 
 
 
 Invoke the wireshark and examine the various menus  and controls of the tool:
 
+![ws](/ARP-Attack-and-Network-Sniffing/images4/wireshark.png)
 
 ## RESULT:
 The kali linux tools for ARP Attack and Network Sniffing were identified successfully
